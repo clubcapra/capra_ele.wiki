@@ -2,8 +2,9 @@
 
 Welcome to the wiki
 
-The wiki is split up into multiple parts. 
-
-1. Diagrams
-2. PCB 
-3. General Information
+## Robots
+* Capra 7
+    * [Diagrams](https://github.com/clubcapra/capra_ele/wiki/Capra-7-electrical-diagram)
+    * [PCB](https://github.com/clubcapra/capra_ele/wiki/Capra-7-PCB)
+    * General Information
+    * Troubleshooting

@@ -1,0 +1,1 @@
+# Capra 7 electrical diagram

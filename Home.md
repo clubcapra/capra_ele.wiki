@@ -7,4 +7,4 @@ Welcome to the wiki
     * [Diagrams](https://github.com/clubcapra/capra_ele/wiki/Capra-7-electrical-diagram)
     * [PCB](https://github.com/clubcapra/capra_ele/wiki/Capra-7-PCB)
     * [General Information](https://github.com/clubcapra/capra_ele/wiki/Capra-7-General-Information)
-    * Troubleshooting
+    * [Troubleshooting] (https://github.com/clubcapra/capra_ele/wiki/Capra-7-electrical-troubleshooting)

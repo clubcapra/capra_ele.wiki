@@ -1,1 +1,0 @@
-# Capra 7 General Information
